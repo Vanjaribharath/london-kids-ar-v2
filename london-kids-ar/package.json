@@ -1,0 +1,22 @@
+{
+  "name": "london-kids-ar-preschool",
+  "version": "2.0.0",
+  "description": "London Kids AR Preschool — Realistic 3D AR Learning App for Ages 1-6",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "eslintConfig": { "extends": ["react-app"] },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  },
+  "homepage": "."
+}
